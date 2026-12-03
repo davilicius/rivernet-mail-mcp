@@ -1,0 +1,284 @@
+{
+  "name": "DRAFT Rivernet mail MCP - owner TEMPLATE",
+  "nodes": [
+    {
+      "parameters": {
+        "authentication": "n8nOAuth2",
+        "requireExecuteAccess": true,
+        "path": "rivernet-mail-REPLACE_WITH_GENERATOR"
+      },
+      "type": "@n8n/n8n-nodes-langchain.mcpTrigger",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "00000000-0000-4000-8000-000000000001",
+      "name": "MCP Rivernet mail owner TEMPLATE"
+    },
+    {
+      "parameters": {
+        "content": "## Plantilla personal Rivernet Mail\n1. Genere una copia con npm run template:new para obtener una ruta MCP única.\n2. Importe la copia en su proyecto personal y manténgala inactiva mientras configura.\n3. Seleccione su credencial IMAP personal en las diez herramientas. Seleccione su credencial SMTP personal sólo en mail_send y mail_reply; debe ser el mismo usuario.\n4. MCP Trigger: n8n User Auth (OAuth2) y Require Workflow Execute Permission activado.\n5. Pruebe la conexión sin enviar: mail_profile y mail_folders; para componer use dryRun:true con destinatario sintético. Después publique y autorice su cliente con la URL MCP de producción.\n6. Revocar: desactive sólo este workflow y retire el acceso OAuth del cliente."
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -500,
+        -360
+      ],
+      "id": "00000000-0000-4000-8000-000000000002",
+      "name": "Instrucciones del propietario"
+    },
+    {
+      "parameters": {
+        "operation": "folders"
+      },
+      "type": "CUSTOM.rivernetMailTool",
+      "typeVersion": 1,
+      "position": [
+        -500,
+        260
+      ],
+      "id": "00000000-0000-4000-8000-000000000003",
+      "name": "mail_folders"
+    },
+    {
+      "parameters": {
+        "operation": "search"
+      },
+      "type": "CUSTOM.rivernetMailTool",
+      "typeVersion": 1,
+      "position": [
+        -180,
+        260
+      ],
+      "id": "00000000-0000-4000-8000-000000000004",
+      "name": "mail_search"
+    },
+    {
+      "parameters": {
+        "operation": "read"
+      },
+      "type": "CUSTOM.rivernetMailTool",
+      "typeVersion": 1,
+      "position": [
+        140,
+        260
+      ],
+      "id": "00000000-0000-4000-8000-000000000005",
+      "name": "mail_read"
+    },
+    {
+      "parameters": {
+        "operation": "attachment"
+      },
+      "type": "CUSTOM.rivernetMailTool",
+      "typeVersion": 1,
+      "position": [
+        460,
+        260
+      ],
+      "id": "00000000-0000-4000-8000-000000000006",
+      "name": "mail_attachment"
+    },
+    {
+      "parameters": {
+        "operation": "send"
+      },
+      "type": "CUSTOM.rivernetMailTool",
+      "typeVersion": 1,
+      "position": [
+        780,
+        260
+      ],
+      "id": "00000000-0000-4000-8000-000000000007",
+      "name": "mail_send"
+    },
+    {
+      "parameters": {
+        "operation": "reply"
+      },
+      "type": "CUSTOM.rivernetMailTool",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        260
+      ],
+      "id": "00000000-0000-4000-8000-000000000008",
+      "name": "mail_reply"
+    },
+    {
+      "parameters": {
+        "operation": "profile"
+      },
+      "type": "CUSTOM.rivernetMailTool",
+      "typeVersion": 1,
+      "position": [
+        -500,
+        520
+      ],
+      "id": "00000000-0000-4000-8000-000000000009",
+      "name": "mail_profile"
+    },
+    {
+      "parameters": {
+        "operation": "folder_counts"
+      },
+      "type": "CUSTOM.rivernetMailTool",
+      "typeVersion": 1,
+      "position": [
+        -180,
+        520
+      ],
+      "id": "00000000-0000-4000-8000-00000000000a",
+      "name": "mail_folder_counts"
+    },
+    {
+      "parameters": {
+        "operation": "batch_read"
+      },
+      "type": "CUSTOM.rivernetMailTool",
+      "typeVersion": 1,
+      "position": [
+        140,
+        520
+      ],
+      "id": "00000000-0000-4000-8000-00000000000b",
+      "name": "mail_batch_read"
+    },
+    {
+      "parameters": {
+        "operation": "thread"
+      },
+      "type": "CUSTOM.rivernetMailTool",
+      "typeVersion": 1,
+      "position": [
+        460,
+        520
+      ],
+      "id": "00000000-0000-4000-8000-00000000000c",
+      "name": "mail_thread"
+    }
+  ],
+  "connections": {
+    "mail_folders": {
+      "ai_tool": [
+        [
+          {
+            "node": "MCP Rivernet mail owner TEMPLATE",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "mail_search": {
+      "ai_tool": [
+        [
+          {
+            "node": "MCP Rivernet mail owner TEMPLATE",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "mail_read": {
+      "ai_tool": [
+        [
+          {
+            "node": "MCP Rivernet mail owner TEMPLATE",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "mail_attachment": {
+      "ai_tool": [
+        [
+          {
+            "node": "MCP Rivernet mail owner TEMPLATE",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "mail_send": {
+      "ai_tool": [
+        [
+          {
+            "node": "MCP Rivernet mail owner TEMPLATE",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "mail_reply": {
+      "ai_tool": [
+        [
+          {
+            "node": "MCP Rivernet mail owner TEMPLATE",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "mail_profile": {
+      "ai_tool": [
+        [
+          {
+            "node": "MCP Rivernet mail owner TEMPLATE",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "mail_folder_counts": {
+      "ai_tool": [
+        [
+          {
+            "node": "MCP Rivernet mail owner TEMPLATE",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "mail_batch_read": {
+      "ai_tool": [
+        [
+          {
+            "node": "MCP Rivernet mail owner TEMPLATE",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "mail_thread": {
+      "ai_tool": [
+        [
+          {
+            "node": "MCP Rivernet mail owner TEMPLATE",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false
+  },
+  "active": false,
+  "pinData": {},
+  "tags": []
+}

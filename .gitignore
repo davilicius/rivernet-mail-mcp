@@ -1,0 +1,6 @@
+node_modules/
+n8n-node/node_modules/
+n8n-node/dist/
+*.log
+.env
+n8n/rivernet-mail-*.json

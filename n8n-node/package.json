@@ -1,0 +1,22 @@
+{
+  "name": "n8n-nodes-rivernet-mail",
+  "version": "0.6.0",
+  "private": true,
+  "description": "Rivernet IMAP and explicit SMTP tools with native n8n credentials",
+  "main": "dist/nodes/RivernetMailTool.node.js",
+  "n8n": {
+    "nodes": [
+      "dist/nodes/RivernetMailTool.node.js"
+    ]
+  },
+  "dependencies": {
+    "@langchain/core": "1.2.0",
+    "imapflow": "2.10.0",
+    "mailparser": "3.14.1",
+    "nodemailer": "10.3.1",
+    "zod": "3.25.67"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
